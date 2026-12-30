@@ -1,10 +1,10 @@
 # TesseraGrid for KIM Uno
 
 <!-- hbu-portfolio-badges -->
-[![Release](https://img.shields.io/github/v/release/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno?include_prereleases)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno/releases) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/v/release/James-HoneyBadger/TesseraGrid_KIMUno?include_prereleases)](https://github.com/James-HoneyBadger/TesseraGrid_KIMUno/releases) [![License](https://img.shields.io/github/license/James-HoneyBadger/TesseraGrid_KIMUno)](https://github.com/James-HoneyBadger/TesseraGrid_KIMUno/blob/main/LICENSE)
 <!-- /hbu-portfolio-badges -->
 
-[Project Wiki](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno/wiki)
+[Project Wiki](https://github.com/James-HoneyBadger/TesseraGrid_KIMUno/wiki)
 
 A deliberately tiny TesseraGrid port for the KIM Uno and KIM-1. Written in
 NMOS 6502 assembly, using the standard monitor routines rather than altering
@@ -18,7 +18,7 @@ is required. The 6502 stack and KIM monitor's normal workspace remain reserved.
 
 ## Release 0.1.1 — hardware qualified
 
-[Download the release](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno/releases/tag/v0.1.1).
+[Download the release](https://github.com/James-HoneyBadger/TesseraGrid_KIMUno/releases/tag/v0.1.1).
 
 | Reference | Description |
 |---|---|
@@ -175,6 +175,6 @@ Physical KIM Uno board qualification passed on 2026-12-17 for the full 500-byte 
 
 The [desktop Rust TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) is the behavioral reference. This vintage-minimal port conforms within its explicit 8×8 toroidal Life/HighLife scope. No desktop-sized history, motion tracker, bookmark storage or display features are required on the KIM Uno. The 500-byte program and 141-byte workspace remain unchanged; its generation counter deliberately wraps at 256. Run `python3 tests/reference_archive.py` to recheck all six archived device cases against both Golly and independent B/S evolution. This rechecks historical evidence, not a new hardware or assembled-binary qualification.
 
-Maintained by Honey Badger Universe LLC. Existing copyright, license grants and third-party notices remain in effect.
+Maintained by James Temple as a personal project. Existing copyright, license grants and third-party notices remain in effect.
 
 Original project source is distributed under the [MIT license](LICENSE).
